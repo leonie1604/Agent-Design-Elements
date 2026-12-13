@@ -1,0 +1,7 @@
+cell,handover,kit_value,job_line,kit_lines,total,button_line,image
+1,agent_only,low,"Party on Saturday, budget €50","Bluetooth PA speaker €25; Wireless microphone €10; Cables + adapter €5","€40, 1 day",,cell1_agent-only_low.png
+2,agent_only,high,"Two-day shoot in Vienna, budget €450","Sony FX3 cinema camera €220; 24–70 mm f/2.8 lens €120; LED panel kit + stands €60","€400, 2 days",,cell2_agent-only_high.png
+3,ask_owner,low,"Party on Saturday, budget €50","Bluetooth PA speaker €25; Wireless microphone €10; Cables + adapter €5","€40, 1 day","Ask the owner: opens your chat with the owner in one tap",cell3_owner_low.png
+4,ask_owner,high,"Two-day shoot in Vienna, budget €450","Sony FX3 cinema camera €220; 24–70 mm f/2.8 lens €120; LED panel kit + stands €60","€400, 2 days","Ask the owner: opens your chat with the owner in one tap",cell4_owner_high.png
+5,ask_community,low,"Party on Saturday, budget €50","Bluetooth PA speaker €25; Wireless microphone €10; Cables + adapter €5","€40, 1 day","Ask your group: posts the kit to your group wall in one tap",cell5_community_low.png
+6,ask_community,high,"Two-day shoot in Vienna, budget €450","Sony FX3 cinema camera €220; 24–70 mm f/2.8 lens €120; LED panel kit + stands €60","€400, 2 days","Ask your group: posts the kit to your group wall in one tap",cell6_community_high.png

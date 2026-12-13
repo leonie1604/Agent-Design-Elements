@@ -1,1 +1,12 @@
-
+# Real survey answers never go into Git (slide L04 p.32). Keep only the empty folder.
+data/raw/*
+!data/raw/.gitkeep
+# API keys
+.Renviron
+.env
+# Local settings and system files
+.claude/settings.local.json
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/

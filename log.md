@@ -1,1 +1,5 @@
+# Log
 
+One line per agent run: date · who · what was asked · what changed · checks.
+
+- 2026-12-13 · Natalie · filled PROJECT.md, .gitignore, README, codebook draft, check.R; added design table, six mock-ups and 40 simulated answers (drafted with Claude, reviewed by the team) · check.R written, first run still to do
